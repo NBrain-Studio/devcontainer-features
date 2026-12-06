@@ -1,0 +1,17 @@
+{
+  "id": "nbrain-cli",
+  "version": "1.0.0",
+  "name": "NBrain Sovereign MENA Compliance & Clinical AI CLI",
+  "documentationURL": "https://nbrain-studio.github.io/",
+  "description": "Installs NBrain open-source MENA e-invoicing (ZATCA/ETA/PINT-AE), clinical DICOM/CephTrace, and Android 16KB ELF64 auditing tools inside GitHub Codespaces & VS Code Dev Containers.",
+  "options": {
+    "version": {
+      "type": "string",
+      "default": "1.0.0",
+      "description": "Release version to install"
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}

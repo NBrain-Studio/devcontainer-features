@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use devcontainer-features in research or production systems, please cite it as below."
+type: software
+title: "NBrain DevContainer Features for GitHub Codespaces & VS Code"
+abstract: "Dev Container Feature packaging NBrain MENA compliance and clinical AI developer tools for Codespaces and Dev Containers."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NBrain-Studio/devcontainer-features"
+url: "https://nbra.in/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "devcontainer"
+  - "codespaces"
+  - "vscode"
+  - "nbrain"
+  - "mena-compliance"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"
