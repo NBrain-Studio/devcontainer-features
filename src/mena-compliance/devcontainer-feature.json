@@ -1,0 +1,25 @@
+{
+  "id": "mena-compliance",
+  "version": "1.0.0",
+  "name": "NBrain MENA E-Invoicing, Sovereign GRC & Clinical AI CLI Suite",
+  "documentationURL": "https://github.com/NBrain-Studio/devcontainer-features",
+  "description": "Installs NBrain deterministic CLI validators for Saudi ZATCA Phase 2, UAE Peppol PINT-AE, Egypt ETA, Android 16KB ELF64, and Trojan Source RTL Bidi checks into any Dev Container or GitHub Codespace.",
+  "options": {
+    "defaultCountry": {
+      "type": "string",
+      "proposals": [
+        "SA",
+        "AE",
+        "EG",
+        "BH",
+        "OM",
+        "JO"
+      ],
+      "default": "SA",
+      "description": "Default MENA VAT & e-invoicing regime."
+    }
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}
